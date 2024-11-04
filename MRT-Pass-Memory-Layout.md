@@ -1,5 +1,3 @@
-# NFC Reader Memory Layout
-
 This document provides a comprehensive overview of the memory layout and data storage mechanisms utilized by the `NfcReader` class in the MRT Buddy application. It details how transaction data is organized within the NFC-F (FeliCa) compatible card/tag, including the specific memory addresses and blocks involved. Additionally, it highlights areas of uncertainty, particularly regarding the storage of date information.
 
 ## Table of Contents
@@ -105,31 +103,6 @@ While the exact byte offsets and data types within each block are subject to ver
 | 14 - 15    | Additional Metadata | 2 bytes | Any extra information related to the transaction |
 
 **Note**: The above structure is an assumed layout and may vary based on the actual NFC tag specifications. Verification through official documentation or empirical testing is recommended.
-
-## Communication Protocol
-
-The `NfcReader` communicates with the NFC-F tag through a series of well-defined steps to retrieve and interpret transaction data. The process involves constructing a command to request specific blocks, sending this command to the NFC tag, receiving the response, and parsing the received data into usable transaction information.
-
-### Sequence Diagram
-
-The following Mermaid sequence diagram illustrates the high-level interaction between the `NfcReader`, the NFC tag, and the parsing components during the transaction history retrieval process.
-
-```mermaid
-sequenceDiagram
-    participant User
-    participant NfcReader
-    participant NFC_Tag
-    participant TransactionParser
-
-    User->>NfcReader: Initiate readTransactionHistory()
-    NfcReader->>NFC_Tag: Send read command with service code and block list
-    NFC_Tag-->>NfcReader: Respond with requested data blocks
-    NfcReader->>TransactionParser: Parse received data into transactions
-    TransactionParser-->>NfcReader: Return list of Transaction objects
-    NfcReader-->>User: Provide transaction history
-```
-
-## Uncertainties and Considerations
 
 ### Date Storage
 

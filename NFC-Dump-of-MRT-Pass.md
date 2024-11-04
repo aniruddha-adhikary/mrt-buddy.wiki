@@ -1,3 +1,4 @@
+```
 ** TagInfo Scan (version 5.0.0) 03-Nov-24 09:48:47 **
 Report Type: -- IC INFO ------------------------------
 
@@ -168,3 +169,4 @@ System Code 0x90E3
     ~ Protected (no access)
 
 --------------------------------------
+```

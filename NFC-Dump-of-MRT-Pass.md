@@ -1,3 +1,5 @@
+Obtained via https://play.google.com/store/apps/details?id=com.nxp.taginfolite&hl=en_SG in Full Scan Mode.
+
 ```
 ** TagInfo Scan (version 5.0.0) 03-Nov-24 09:48:47 **
 Report Type: -- IC INFO ------------------------------
@@ -127,15 +129,13 @@ System Code 0x90E3
     ~ Protected (no access)
   - Service: 0x250F #148 Cyclic Access R/O     
 
-[0000] 40 20 31 5F 59 60 01 41 01 03 12 00 00 1B 00 00 |@ 1_Y`.A........|
-[0001] C0 20 31 5F 56 20 01 1E 02 17 00 00 00 00 00 00 |. 1_V ..........|
-[0002] 40 20 31 5F 52 80 01 1E 02 16 12 00 00 1B 00 00 |@ 1_R...........|
+[ REDACTED ]
+
   - Service: 0x2608 #152 Random Access R/W     
     ~ Protected (no access)
   - Service: 0x260B #152 Random Access R/O     
 
-[0000] 01 1E 00 00 00 00 00 00 2D 00 00 00 00 00 00 00 |........-.......|
-[0001] 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 |................|
+[ REDACTED ]
   - Service: 0x2708 #156 Random Access R/W     
     ~ Protected (no access)
   - Service: 0x270A #156 Random Access R/O     

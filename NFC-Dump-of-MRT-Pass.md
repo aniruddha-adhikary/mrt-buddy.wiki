@@ -61,7 +61,7 @@ Advanced Protocol Features:
 
 # Memory Content:
 System Code 0x90E3
-* IDm: 01:2E:55:08:3F:12:36:1C
+* IDm: xxxxxxxx
 * Area #0: 0x0000 - 0xFFFE
 * Area #1: 0x1000 - 0x1FFF
 * Area #2: 0x2000 - 0x2FFF
